@@ -22,7 +22,7 @@
     "@truecourse/shared": "workspace:^",
     "@truecourse/spec-consolidator": "workspace:*",
     "commander": "^12.1.0",
-    "js-yaml": "^4.1.0"
+    "js-yaml": "^4.3.0"
   },
   "optionalDependencies": {
     "node-windows": "^1.0.0-beta.8"
